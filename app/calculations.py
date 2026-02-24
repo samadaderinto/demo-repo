@@ -1,2 +1,3 @@
 def compute_value():
-    return "base"
+    val = "branchA"
+    return val
